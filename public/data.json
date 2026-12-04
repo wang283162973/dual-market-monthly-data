@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-04T09:59:13+08:00",
+  "generatedAt": "2026-12-04T21:41:21+08:00",
   "currentMonth": "2026-12",
   "latestTradeDate": "2026-11-27",
   "source": "800005官方序列+东方财富妙想全A成交与广度汇总+东方财富板块快照与前复权日线；券商及互联网金融按2026-08-24确认的新名单",
@@ -2034,9 +2034,9 @@
         ],
         [
           22.96,
-          23.77,
-          22.96,
-          23.77
+          22.49,
+          22.49,
+          23.44
         ]
       ],
       "firstMonth": "2007-01",
@@ -7308,9 +7308,9 @@
         ],
         [
           3.44792892,
-          0.9604514,
-          0.9604514,
-          3.44792892
+          4.97395439,
+          2.36934797,
+          4.97395439
         ]
       ],
       "firstMonth": "2007-01",
@@ -7727,7 +7727,7 @@
         4.90906196,
         5.0508584,
         5.31022628,
-        2.39878996
+        3.40216571
       ],
       "valueMode": "monthlyMean"
     },
@@ -10789,9 +10789,9 @@
         ],
         [
           4.57182814,
-          3.51530765,
+          18.8788808,
           3.28165806,
-          4.57182814
+          18.8788808
         ]
       ],
       "firstMonth": "2009-12",
@@ -11208,7 +11208,7 @@
         15.98775827,
         18.91365822,
         20.56349017,
-        3.67001276
+        7.51090605
       ],
       "valueMode": "monthlyMean"
     },
@@ -12652,9 +12652,9 @@
         ],
         [
           1.32596357,
-          3.66005781,
+          3.79554763,
           1.17527512,
-          3.66005781
+          3.79554763
         ]
       ],
       "firstMonth": "2009-12",
@@ -15105,9 +15105,9 @@
         ],
         [
           23.809,
-          24.332,
-          23.706,
-          24.332
+          23.116,
+          23.116,
+          23.877
         ]
       ],
       "firstMonth": "1993-03",
@@ -17558,8 +17558,8 @@
         ],
         [
           28.75645595,
-          27.24804925,
-          27.24804925,
+          25.59735008,
+          25.59735008,
           28.93796356
         ]
       ],
@@ -20041,9 +20041,9 @@
         ],
         [
           20.61160305,
-          21.17847328,
-          20.61160305,
-          21.17847328
+          19.88816794,
+          19.88816794,
+          20.78847328
         ]
       ],
       "firstMonth": "1992-09",
@@ -22524,8 +22524,8 @@
         ],
         [
           17.45467597,
-          17.38935474,
-          17.38935474,
+          16.98548232,
+          16.98548232,
           17.92916642
         ]
       ],
@@ -29249,17 +29249,19 @@
     "completeThrough": "2026-11-27",
     "allACloseThrough": "2026-12-04",
     "allACloseMissingDates": [],
-    "stockSnapshotCount": 182,
+    "stockSnapshotCount": 187,
     "expectedSnapshotCount": 189,
     "miaoxiangQfqCount": 0,
     "miaoxiangBjCount": 0,
-    "exchangeFallbackCount": 71,
-    "failureCount": 4,
+    "exchangeFallbackCount": 0,
+    "failureCount": 6,
     "failures": [
       "妙想全A与个股:妙想未返回完整全A日线",
-      "交易所备用601059:上交所本月日线为空",
-      "交易所备用601198:上交所本月日线为空",
-      "板块备用仍缺3只:601059,601198,800005"
+      "800005官方日线:('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "600362前复权备用:('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "300059前复权备用:('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "300033前复权备用:('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "600036前复权备用:('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     ],
     "note": "800005只接受代码47.800005官方序列，全部A股算术平均收盘价不得替代；云端保留当月逐日原始值后重算月K，接口失败时不清空上次正确值；互联网金融子集固定为同花顺、东方财富、大智慧、指南针。"
   }
